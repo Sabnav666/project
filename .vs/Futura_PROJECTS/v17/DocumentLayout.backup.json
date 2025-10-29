@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|c:\\users\\sabna\\source\\repos\\futura_projects\\futura_projects\\conditionalstatements.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\conditionalstatements.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|c:\\users\\sabna\\source\\repos\\futura_projects\\futura_projects\\swap.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\swap.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|c:\\users\\sabna\\source\\repos\\futura_projects\\futura_projects\\viewswitcher.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\viewswitcher.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\futura_projects\\while_loop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\while_loop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|c:\\users\\sabna\\source\\repos\\futura_projects\\futura_projects\\loop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\loop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\futura_projects\\parameterised_function.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\parameterised_function.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\futura_projects\\functions.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\functions.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\futura_projects\\example_functions.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\example_functions.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|c:\\users\\sabna\\source\\repos\\futura_projects\\futura_projects\\mathfunction.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\mathfunction.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\futura_projects\\string_functions.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\string_functions.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\futura_projects\\example_functions.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\example_functions.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\futura_projects\\functions.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\functions.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\futura_projects\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C369E26-C677-4ECD-9BAF-C419F4481487}|Futura_PROJECTS\\Futura_PROJECTS.csproj|solutionrelative:futura_projects\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "conditionalStatements.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\conditionalStatements.aspx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\conditionalStatements.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\conditionalStatements.aspx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\conditionalStatements.aspx.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T17:08:03.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "swap.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\swap.aspx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\swap.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\swap.aspx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\swap.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T17:05:23.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ViewSwitcher.ascx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\ViewSwitcher.ascx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\ViewSwitcher.ascx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\ViewSwitcher.ascx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\ViewSwitcher.ascx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T17:05:08.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "loop.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\loop.aspx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\loop.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\loop.aspx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\loop.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T16:50:23.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "mathFunction.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\mathFunction.aspx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\mathFunction.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\mathFunction.aspx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\mathFunction.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T17:14:02.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Parameterised_Function.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\Parameterised_Function.aspx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\Parameterised_Function.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\Parameterised_Function.aspx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\Parameterised_Function.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:29:05.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Example_Functions.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\Example_Functions.aspx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\Example_Functions.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\Example_Functions.aspx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\Example_Functions.aspx.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAawC8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:14:35.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Example_Functions.aspx",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\Example_Functions.aspx",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\Example_Functions.aspx",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\Example_Functions.aspx",
+              "RelativeToolTip": "Futura_PROJECTS\\Example_Functions.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-22T16:12:46.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "while_loop.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\while_loop.aspx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\while_loop.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\while_loop.aspx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\while_loop.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T04:31:21.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "functions.aspx",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\functions.aspx",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\functions.aspx",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\functions.aspx",
+              "RelativeToolTip": "Futura_PROJECTS\\functions.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-22T16:13:56.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "functions.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\functions.aspx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\functions.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\functions.aspx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\functions.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:00:16.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "String_Functions.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\String_Functions.aspx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\String_Functions.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\String_Functions.aspx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\String_Functions.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:43:53.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "About.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\About.aspx.cs",
+              "RelativeDocumentMoniker": "Futura_PROJECTS\\About.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\Futura_PROJECTS\\Futura_PROJECTS\\About.aspx.cs",
+              "RelativeToolTip": "Futura_PROJECTS\\About.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:31:29.355Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
